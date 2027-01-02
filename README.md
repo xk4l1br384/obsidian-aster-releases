@@ -24,23 +24,25 @@ Aster is made by [LoZazaMastro](https://github.com/LoZazaMastro), and most of wh
 
 ## What's different
 
-Obsidian 2.0.1 is the version you can download. It's built on Aster 1.2.0, so the official Aster has newer features that Obsidian doesn't have yet. Compared on December 29, 2026.
+Obsidian 2.0.3 is the version you can download. It's built on Aster 1.3.6, so the official Aster has newer features that Obsidian doesn't have yet. Compared on January 2, 2027.
 
-| | Official Aster 1.3.6 | Obsidian 2.0.1 |
+| | Official Aster 1.4.0 | Obsidian 2.0.3 |
 | :-- | :-- | :-- |
 | **Games from another PC** | Not built in | Stream tab, using [Nightjar](https://github.com/RamazanKara/nightjar) |
-| **2026 Steam Controller** | Not supported yet | Works with Steam open or closed |
+| **2026 Steam Controller** | Supported since 1.4.0 | Supported, including in YouTube through VacuumTube |
 | **YouTube** | The website, inside Aster | The TV version, using [VacuumTube](https://github.com/shy1132/VacuumTube) |
 | **Plex HTPC and Netflix** | Add them as apps | Each has its own setup in Settings |
 | **Long game lists** | Scroll | LT and RT jump a page and show the letter |
 | **Random game** | No | View picks an installed game for you |
 | **Themes and reading** | Dark and Light | Two more themes, high contrast and larger text |
-| **Aster Vision, performance overlay, Lossless Scaling, OptiScaler** | ✓ | Not yet |
-| **Discord, Spotify, cloud saves, installing games and emulators** | ✓ | Switched off in 2.0.1 |
+| **Apps on Home** | No row for apps | An Applications row under your games, with favorites first |
+| **Installing games and emulators, cloud saves** | ✓ | ✓ |
+| **Discord and Spotify** | ✓ | Optional, off until you turn them on |
+| **Aster Vision, performance overlay, Lossless Scaling, OptiScaler** | ✓ | Switched off for now |
 
 Nightjar, VacuumTube and Plex HTPC are separate apps that you install yourself.
 
-I've also [offered the Steam Controller work to the official Aster](https://github.com/LoZazaMastro/Aster/pull/74).
+My Steam Controller work is now [part of the official Aster](https://github.com/LoZazaMastro/Aster/pull/74) too.
 
 ## My focus: self-hosted media
 
@@ -48,22 +50,23 @@ I'm building this around my own music and videos. Today, Obsidian plays your mus
 
 Stremio is supported and will stay as it is, with no future updates planned.
 
-## What's next
+## What's new and what's next
 
-**In private testing for 2.0.2**
+**New in 2.0.3**
 
-- Steam Controller fixes, including in YouTube
-- Game and emulator installs and cloud saves, switched back on
-- Discord and Spotify as options, off until you turn them on
+- Most offline games pause when you open Control Center, Obsidian's own pages or another app
+- Settings sorted into seven groups
+- Obsidian's own look, to match the logo above
 - A mouse switch for the controller in Control Center
 - A choice of Stable or Preview updates
 
+Some of it hasn't been tried on a TV yet. The [release notes](https://github.com/xk4l1br384/obsidian-aster-releases/releases/tag/v2.0.3) list what.
+
 **Planned**
 
-- The fixes and features from newer Aster versions
 - One-press installs of Nightjar and VacuumTube, with no keyboard or browser
+- The fixes and features from Aster 1.4.0
 - Your Plex library on Obsidian's own screens
-- Obsidian's own look, to match the logo above
 
 **Maybe later**
 
@@ -77,7 +80,7 @@ Stremio is supported and will stay as it is, with no future updates planned.
 
 Obsidian needs 64-bit Windows, and keeps its settings separate from the official Aster.
 
-- **2026 Steam Controller:** there's nothing to set up. In 2.0.1, YouTube with Steam open needs Steam's desktop layout: hold Start for about three seconds to switch.
+- **2026 Steam Controller:** there's nothing to set up. It also works in YouTube in Steam's gamepad layout. If it doesn't respond there, check **Use the 2026 Steam Controller in VacuumTube** in Settings.
 - **Original Steam Controller:** connect it before setup and choose **Copy Aster path**. In Steam, choose **Games → Add a Non-Steam Game to My Library**, browse to that path and add it. Then start Obsidian from Steam.
 - **Gaming Mode at sign-in:** leave it off for now. I haven't finished testing updates and uninstalling with it on.
 
